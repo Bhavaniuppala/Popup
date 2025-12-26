@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>javascript popup Boxes</title>
+    </head>
+    <body>
+        <h2>JavaScript popup Boxes Example</h2>
+        <button onclick="showAlert()">Alert Box</button>
+        <button onclick="showConfirm()">Confirm Box</button>
+        <button onclick="showPrompt()">Prompt Box</button>
+        <p id="output"></p>
+        <script>
+            //1.Alert Box
+            function showAlert() {
+                window.alert("This is an alert message!");
+            }
+            //2.Confirm Box 
+            function showConfirm(){
+                var result=window.confirm("Do you want to continue?");
+                if(result) {
+                    document.getElementById("output").innerHTML = "User clicked OK";
+                }
+            }
+            //3.Prompt Box
+            function showPrompt() {
+                var name = window.prompt("Enter your name:");
+                if (name ==null && name === "") {
+                    document.getElementById("output").innerHTML = "No name entered";
+                } else {
+                    document.getElementById("output").innerHTML = "Hello, " + name;
+                }
+            }
+        </script>
+    </body>
+</html>
